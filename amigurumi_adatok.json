@@ -1,0 +1,22 @@
+[
+  {
+    "nev": "Baba",
+    "fonal": "catania",
+    "kesz_sor": 55,
+    "ossz_sor": 55,
+    "sor_per_gramm": 1.5,
+    "gombolyag_gramm": 100.0,
+    "szukseges_gramm": 36.7,
+    "gombolyag_db": 1
+  },
+  {
+    "nev": "Kicsi",
+    "fonal": "himalaya",
+    "kesz_sor": 0,
+    "ossz_sor": 110,
+    "sor_per_gramm": 1.0,
+    "gombolyag_gramm": 100.0,
+    "szukseges_gramm": 110.0,
+    "gombolyag_db": 2
+  }
+]
