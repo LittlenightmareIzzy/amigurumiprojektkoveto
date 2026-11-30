@@ -1,7 +1,7 @@
 HALLGATÓ
 Varga Henrietta Izabella (JBUXHO)
 
-Program leírása
+Feladat leírása
 Az alkalmazás egy grafikus asztali segédprogram amigurumi minták és fonaligények nyilvántartására. A felhasználó felvehet új mintadarabokat, kiszámíthatja a várható fonalmennyiséget és a szükséges gombolyagok számát, valamint gomb- és listaeseményekkel követheti az elkészült sorokat. Az adatok mentése és betöltése JSON fájlban történik. A program indítása a python main.py paranccsal történik, a beépített tkinter és math, valamint a json és os modulok segítségével.
 
 MODULOK ÉS A MODULOKBAN HASZNÁLT FÜGGVÉNYEK
